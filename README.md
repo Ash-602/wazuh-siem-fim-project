@@ -45,7 +45,7 @@ The Windows endpoint forwarded monitoring data through the Wazuh Agent to the Ma
 ### 3. File Integrity Monitoring
 Configured real-time monitoring for:
 
-# C:\WazuhTest
+`C:\WazuhTest`
 
 The following controlled tests were performed:
 
